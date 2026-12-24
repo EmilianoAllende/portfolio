@@ -121,4 +121,4 @@ portfolio/
 
 - Private/internal project folders (such as `backend-notas-can`), raw database exports (`Tablas`), raw workflow JSONs (`Flujos`), real `.env` files, and live API secrets are **not** committed to this repository.
 - The current working tree has been sanitized to remove hardcoded internal webhook domains, personal/organization email addresses in mock data, local database passwords in `.env.example`, a stray `bash.exe.stackdump` file, and nested `.git` metadata files previously tracked inside `SmartbotAI/`.
-- _Git history note:_ Sanitization edits apply to `HEAD` going forward; earlier commits in git history still reflect pre-sanitization files unless the repository history is explicitly rewritten or re-initialized.
+- _Git history note:_ Repository history was rewritten with `git filter-repo` to scrub those legacy endpoints, email addresses, local `.env.example` passwords, `bash.exe.stackdump`, and nested git metadata files across prior commits.

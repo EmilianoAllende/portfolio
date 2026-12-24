@@ -121,4 +121,4 @@ portfolio/
 
 - No se incluyen carpetas internas/privadas (como `backend-notas-can`), exportaciones crudas de tablas (`Tablas`), JSONs crudos de automatizaciones (`Flujos`), archivos `.env` reales ni claves de API activas en este repositorio.
 - El árbol de trabajo actual fue sanitizado para remover dominios internos de webhooks hardcodeados, correos personales o de organizaciones en datos mock, contraseñas locales en `.env.example`, el archivo residual `bash.exe.stackdump` y metadatos `.git` anidados previamente trackeados en `SmartbotAI/`.
-- _Nota sobre historial de git:_ La sanitización aplica a partir de `HEAD`; los commits previos en el historial de git conservan las versiones anteriores salvo que se reescriba el historial o se reinicialice el repositorio.
+- _Nota sobre historial de git:_ El historial del repositorio fue reescrito con `git filter-repo` para limpiar esos endpoints heredados, correos electrónicos, contraseñas locales en `.env.example`, `bash.exe.stackdump` y metadatos git anidados en commits previos.
