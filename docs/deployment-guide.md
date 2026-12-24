@@ -6,7 +6,7 @@ After moving projects into `projects/henry/` and `projects/ai-clones/`, update t
 
 | Site | New Base Directory | Build Command | Publish Directory |
 | :--- | :--- | :--- | :--- |
-| **Landing** (if deployed) | `Landing` | `npm run build` | `dist` |
+| **Landing** (`portfolio-emiliano.netlify.app`) | `Landing` | `npm run build` | `dist` |
 | **ProyMod1** (`proymod1.netlify.app`) | `projects/henry/ProyMod1` | _(leave empty — static)_ | `.` |
 | **ProyMod2** (`proymod2.netlify.app`) | `projects/henry/ProyMod2/front` | `npx webpack --mode production` | `.` _(or Webpack output dir if changed)_ |
 | **ProyMod3** (`proymod3.netlify.app`) | `projects/henry/ProyMod3/front` | `npm run build` | `dist` |

@@ -5,8 +5,8 @@ English | [Español](README.es.md)
 Full-Stack & AI-Oriented Software Developer building web applications, APIs, and workflow automation systems.
 
 - **GitHub:** [github.com/EmilianoAllende/portfolio](https://github.com/EmilianoAllende/portfolio)
-- **LinkedIn:** _Pending URL_
-- **Portfolio Landing:** [`./Landing/`](Landing/) _(source included; deployed URL pending confirmation)_
+- **LinkedIn:** [linkedin.com/in/emiliano-allende](https://www.linkedin.com/in/emiliano-allende/)
+- **Portfolio Landing:** [portfolio-emiliano.netlify.app](https://portfolio-emiliano.netlify.app) ([`./Landing/`](Landing/))
 - **Deployment Settings:** [`docs/deployment-guide.md`](docs/deployment-guide.md)
 
 ---

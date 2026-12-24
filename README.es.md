@@ -5,8 +5,8 @@
 Desarrollador de Software Full-Stack y orientado a IA, enfocado en aplicaciones web, APIs y sistemas de automatización de flujos.
 
 - **GitHub:** [github.com/EmilianoAllende/portfolio](https://github.com/EmilianoAllende/portfolio)
-- **LinkedIn:** _URL pendiente_
-- **Landing del Portafolio:** [`./Landing/`](Landing/) _(código fuente incluido; URL desplegada pendiente de confirmación)_
+- **LinkedIn:** [linkedin.com/in/emiliano-allende](https://www.linkedin.com/in/emiliano-allende/)
+- **Landing del Portafolio:** [portfolio-emiliano.netlify.app](https://portfolio-emiliano.netlify.app) ([`./Landing/`](Landing/))
 - **Configuración de Despliegue:** [`docs/deployment-guide.md`](docs/deployment-guide.md)
 
 ---
