@@ -1,22 +1,27 @@
 import { IProduct } from "@/interfaces/Product";
 import { notFound } from "next/navigation";
-import swal from "sweetalert";
+import Swal from "sweetalert2";
 import axios from "axios";
 
-const apiUrl = process.env.NEXT_PUBLIC_API_URL
-    // || "http://localhost:3001";
+const apiUrl = process.env.NEXT_PUBLIC_API_URL;
 
 export const getProducts = async (): Promise<IProduct[]> => {
+    if (!apiUrl) {
+        return [];
+    }
     try {
-        const fetch = await axios.get(apiUrl + "/products")
-        // Error común, olvidarse del [data].
-        return fetch.data;
+        const res = await axios.get(`${apiUrl}/products`, { timeout: 5000 });
+        return res.data;
     } catch (error) {
-        swal({
-            title:'Error',
-            text:`Error obtaining the Products: ${error}.`,
-            icon: 'error',
-        })
+        if (typeof window !== "undefined") {
+            Swal.fire({
+                title: "Error",
+                text: `Error obtaining the Products: ${error}.`,
+                icon: "error",
+            });
+        } else {
+            console.error("Error obtaining the Products:", error);
+        }
     }
     return [];
 };

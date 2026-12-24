@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect } from "react";
 import { useFavorites } from "@/contexts/FavoritesContext";
 import Card from "@/components/Card/Card";
 import { useRouter } from "next/navigation";
@@ -10,9 +11,15 @@ export const Favorites = () => {
     const { user } = useAuth();
     const router = useRouter();
 
-    if(!user) {
-        router.push("/home");
-    };
+    useEffect(() => {
+        if (!user) {
+            router.push("/home");
+        }
+    }, [user, router]);
+
+    if (!user) {
+        return null;
+    }
 
     if (favorites.length === 0) {
         return (

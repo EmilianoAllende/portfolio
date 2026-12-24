@@ -2,6 +2,7 @@ import { getProducts } from "@/services/getProducts";
 import { IProduct } from "@/interfaces/Product";
 import Card from "@/components/Card/Card";
 
+export const dynamic = "force-dynamic";
 
 export default async function productsPage() {
     const products: IProduct[] = await getProducts();

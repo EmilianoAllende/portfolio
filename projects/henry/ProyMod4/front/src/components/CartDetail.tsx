@@ -30,7 +30,7 @@ const CartDetail = () => {
             emptyCart();
 
         } else {
-            swal("Error", `Your order can't be processed. ${res}`, "error");
+            Swal.fire("Error", `Your order can't be processed. ${res}`, "error");
         }
     };
 
